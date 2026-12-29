@@ -1,0 +1,1 @@
+# islemci-8bit-pipeline
